@@ -102,8 +102,8 @@ Tested target environment:
 
 ```powershell
 # 1. Clone the repository and enter the project folder
-git clone <your-repo-url>
-cd OnDevice-AI-Assistant
+git clone https://github.com/mayuresh-khare/ondevice-ai-assistant.git
+cd ondevice-ai-assistant
 
 # 2. Create and activate a virtual environment
 python -m venv .venv
@@ -323,5 +323,10 @@ OnDevice-AI-Assistant/
 │   └── sources.md                      # Official public URLs & access date
 ├── submission/
 │   └── one_page_note.md                # One-page internship submission reflection note
-└── screenshots/                        # Placeholder for real running UI screenshots
+└── screenshots/                        # Captured UI screenshots
+    ├── 01-assistant.png                # Assistant landing view
+    ├── 02-document-library.png         # Document Library & chunk browser
+    ├── 03-evaluation.png               # Evaluation Insights dashboard
+    ├── 04-university-index.png         # University Index & Top 5 spotlight
+    └── 05-system-privacy.png           # System & Privacy diagnostics
 ```
