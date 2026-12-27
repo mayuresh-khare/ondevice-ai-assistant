@@ -1,0 +1,1694 @@
+{
+  "generated_at_utc": "2026-12-27T15:08:31.926615+00:00",
+  "model": "qwen2.5:1.5b",
+  "endpoint": "http://localhost:11434/api/generate",
+  "config_snapshot": {
+    "top_k": 3,
+    "similarity_threshold": 0.07,
+    "min_relative_score_ratio": 0.7,
+    "chunk_size": 500,
+    "chunk_overlap": 80,
+    "max_context_chars": 5000,
+    "ollama_options": {
+      "temperature": 0.1,
+      "top_p": 0.9,
+      "num_ctx": 2560,
+      "num_predict": 256,
+      "repeat_penalty": 1.1
+    }
+  },
+  "summary": {
+    "total_questions": 25,
+    "overall_strict_accuracy_pct": 32.0,
+    "overall_mean_answer_score_pct": 46.0,
+    "easy_strict_accuracy_pct": 40.0,
+    "easy_mean_answer_score_pct": 55.0,
+    "hard_strict_accuracy_pct": 0.0,
+    "hard_mean_answer_score_pct": 20.0,
+    "ood_rejection_accuracy_pct": 80.0,
+    "retrieval_hit_rate_answerable_pct": 95.0,
+    "mean_citation_score_answerable_pct": 20.0,
+    "hallucination_count": 7,
+    "hallucination_rate_pct": 28.0,
+    "partial_credit_count": 7,
+    "avg_retrieval_time_s": 0.0063,
+    "avg_generation_time_s": 36.8181,
+    "avg_total_time_s": 36.8252,
+    "avg_python_ram_mb": 211.3108,
+    "avg_ollama_ram_mb": 1627.8308,
+    "peak_python_ram_mb": 211.43,
+    "peak_ollama_ram_mb": 1950.46
+  },
+  "results": [
+    {
+      "id": "E01",
+      "category": "easy",
+      "question": "What is the minimum number of credits to be earned?",
+      "expected_answer": "The minimum number of credits to be earned for the B.Tech AI & DS programme is 165.",
+      "expected_pages": [
+        8,
+        19
+      ],
+      "expected_abstention": false,
+      "explanation": "PDF Page 8 explicitly states 'Minimum Credits to be Earned: 165' under the department curriculum heading, and PDF Page 19 confirms a total of 165 credits across Semesters I to VIII.",
+      "status": "answered",
+      "actual_answer": "The minimum credits to be earned are 165, as stated in Excerpt 2 on Page 7.",
+      "retrieved_pages": [
+        7,
+        8,
+        9,
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.0847
+        },
+        {
+          "chunk_id": 2,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            7,
+            8,
+            9
+          ],
+          "score": 0.0606
+        }
+      ],
+      "top_similarity_score": 0.0847,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "165"
+      ],
+      "missing_facts": [],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0063,
+      "generation_time_s": 6.1706,
+      "total_time_s": 6.1777,
+      "python_ram_mb": 210.68,
+      "ollama_ram_mb": 1232.57
+    },
+    {
+      "id": "E02",
+      "category": "easy",
+      "question": "What are the three Programme Educational Objectives (PEOs)?",
+      "expected_answer": "PEO1: Competent engineering professionals using AI and Data Science to solve engineering problems. PEO2: Capable of pursuing higher studies and research with opportunities in teaching and innovation. PEO3: Improve communication skills, follow professional ethics, and involve in teamwork.",
+      "expected_pages": [
+        3
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'PROGRAMME EDUCATIONAL OBJECTIVES (PEOs)' on PDF Page 3 (printed page 1).",
+      "status": "answered",
+      "actual_answer": "PEO1: Competent engineering professionals to use Artificial Intelligence and Data Science to solve engineering problems.\nPEO2: Capable of pursuing higher studies and research, with wider opportunities in teaching and innovation.\nPEO3: Improve communication skills, follow professional ethics and involve in team work in their profession.",
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 0,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "score": 0.1481
+        }
+      ],
+      "top_similarity_score": 0.1481,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "engineering problems / solve engineering",
+        "higher studies / research",
+        "communication / ethics / team work / teamwork"
+      ],
+      "missing_facts": [],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0058,
+      "generation_time_s": 11.06,
+      "total_time_s": 11.0663,
+      "python_ram_mb": 211.24,
+      "ollama_ram_mb": 1255.73
+    },
+    {
+      "id": "E03",
+      "category": "easy",
+      "question": "What is the course code and credit value of Deep Learning in VI Semester?",
+      "expected_answer": "Deep Learning has course code 22AI603 and carries 4 credits.",
+      "expected_pages": [
+        10,
+        116
+      ],
+      "expected_abstention": false,
+      "explanation": "PDF Page 10 (VI Semester table) and PDF Page 116 (syllabus header '22AI603 DEEP LEARNING 45 0 30 45 4') confirm code 22AI603 and 4 credits.",
+      "status": "answered",
+      "actual_answer": "22AI603 DEEP LEARNING [Page 12]",
+      "retrieved_pages": [
+        9,
+        10,
+        11,
+        12,
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 3,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            9,
+            10
+          ],
+          "score": 0.1059
+        },
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.104
+        },
+        {
+          "chunk_id": 4,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            10,
+            11,
+            12
+          ],
+          "score": 0.1012
+        }
+      ],
+      "top_similarity_score": 0.1059,
+      "cited_pages": [
+        12
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 0.5,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "22AI603"
+      ],
+      "missing_facts": [
+        "4 credit / 4 / four"
+      ],
+      "citation_score": 0.5,
+      "citation_reason": "cited_chunk_offset_page_not_exact_page",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0059,
+      "generation_time_s": 37.0823,
+      "total_time_s": 37.0895,
+      "python_ram_mb": 211.29,
+      "ollama_ram_mb": 1283.2
+    },
+    {
+      "id": "E04",
+      "category": "easy",
+      "question": "What are the course objectives of Data Visualization (22AI701)?",
+      "expected_answer": "The objectives are to understand fundamental concepts and components of data visualization, learn tools and techniques for interactive and effective visualizations, and apply visualization methods to solve real-world and security-related problems.",
+      "expected_pages": [
+        121
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'Course Objectives' of 22AI701 DATA VISUALIZATION on PDF Page 121 (printed page 119).",
+      "status": "answered",
+      "actual_answer": "To understand the fundamental concepts and components used in data visualization.\nTo learn tools and techniques for creating interactive and effective visualizations.\nTo apply visualization methods for solving real-world and security-related problems. [Page 121]",
+      "retrieved_pages": [
+        121,
+        122
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 87,
+          "section": "22AI701 DATA VISUALIZATION",
+          "page_numbers": [
+            121,
+            122
+          ],
+          "score": 0.2612
+        }
+      ],
+      "top_similarity_score": 0.2612,
+      "cited_pages": [
+        121
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "fundamental concepts / components",
+        "interactive / tools and techniques",
+        "real-world / security"
+      ],
+      "missing_facts": [],
+      "citation_score": 1.0,
+      "citation_reason": "exact_expected_page_cited_[121]",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0054,
+      "generation_time_s": 32.3602,
+      "total_time_s": 32.3662,
+      "python_ram_mb": 211.3,
+      "ollama_ram_mb": 1318.67
+    },
+    {
+      "id": "E05",
+      "category": "easy",
+      "question": "What are the course objectives of Natural Language Processing (22AI601)?",
+      "expected_answer": "The objectives are to apply basic mathematical models and methods in NLP applications, apply logistic models for classification and sentiment analysis, and analyze the syntax and semantics of natural languages.",
+      "expected_pages": [
+        110
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'Course Objectives' of 22AI601 NATURAL LANGUAGE PROCESSING on PDF Page 110 (printed page 108).",
+      "status": "answered",
+      "actual_answer": "To apply basic mathematical models and methods in NLP applications to formulate computational solutions.\n[Pages 110-111]",
+      "retrieved_pages": [
+        110,
+        111,
+        247,
+        248,
+        249
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 80,
+          "section": "22AI601 NATURAL LANGUAGE PROCESSING",
+          "page_numbers": [
+            110,
+            111
+          ],
+          "score": 0.2099
+        },
+        {
+          "chunk_id": 199,
+          "section": "22AI047 / 22AIM47 TEXT AND SPEECH ANALYSIS",
+          "page_numbers": [
+            248,
+            249
+          ],
+          "score": 0.1918
+        },
+        {
+          "chunk_id": 198,
+          "section": "22AI047 / 22AIM47 TEXT AND SPEECH ANALYSIS",
+          "page_numbers": [
+            247,
+            248
+          ],
+          "score": 0.1812
+        }
+      ],
+      "top_similarity_score": 0.2099,
+      "cited_pages": [
+        110,
+        111
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [
+        "mathematical models"
+      ],
+      "missing_facts": [
+        "sentiment analysis / classification",
+        "syntax / semantics"
+      ],
+      "citation_score": 1.0,
+      "citation_reason": "exact_expected_page_cited_[110]",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0049,
+      "generation_time_s": 39.8297,
+      "total_time_s": 39.8354,
+      "python_ram_mb": 211.28,
+      "ollama_ram_mb": 1345.84
+    },
+    {
+      "id": "E06",
+      "category": "easy",
+      "question": "What is the course code and credit value of Project Work II in VIII Semester?",
+      "expected_answer": "Project Work II in VIII Semester has course code 22AI801 and carries 10 credits.",
+      "expected_pages": [
+        11
+      ],
+      "expected_abstention": false,
+      "explanation": "PDF Page 11 (VIII Semester table) lists '22AI801 PROJECT WORK II 0 0 300 10 300 60 40 100 EEC'.",
+      "status": "answered",
+      "actual_answer": "22AI801 Project Work II [Page 130]",
+      "retrieved_pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        129,
+        130,
+        131
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 4,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            10,
+            11,
+            12
+          ],
+          "score": 0.1487
+        },
+        {
+          "chunk_id": 95,
+          "section": "22AI801 PROJECT WORK II",
+          "page_numbers": [
+            129,
+            130,
+            131
+          ],
+          "score": 0.1202
+        },
+        {
+          "chunk_id": 2,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            7,
+            8,
+            9
+          ],
+          "score": 0.1175
+        }
+      ],
+      "top_similarity_score": 0.1487,
+      "cited_pages": [
+        130
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "22AI801"
+      ],
+      "missing_facts": [
+        "10"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "cited_wrong_page",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0065,
+      "generation_time_s": 73.06,
+      "total_time_s": 73.0674,
+      "python_ram_mb": 211.28,
+      "ollama_ram_mb": 1383.07
+    },
+    {
+      "id": "E07",
+      "category": "easy",
+      "question": "What is the course code and credit value of Artificial Intelligence in V Semester?",
+      "expected_answer": "Artificial Intelligence in V Semester has course code 22AI501 and carries 4 credits.",
+      "expected_pages": [
+        10,
+        96
+      ],
+      "expected_abstention": false,
+      "explanation": "PDF Page 10 (V Semester table) and PDF Page 96 ('22AI501 ARTIFICIAL INTELLIGENCE 45 0 30 45 4') confirm code 22AI501 and 4 credits.",
+      "status": "abstained_model",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        7,
+        8,
+        9,
+        10,
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.0936
+        },
+        {
+          "chunk_id": 3,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            9,
+            10
+          ],
+          "score": 0.092
+        },
+        {
+          "chunk_id": 2,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            7,
+            8,
+            9
+          ],
+          "score": 0.0873
+        }
+      ],
+      "top_similarity_score": 0.0936,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 0.5,
+      "abstention_detected": true,
+      "abstention_correct": false,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "false_abstention"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.004,
+      "generation_time_s": 38.3393,
+      "total_time_s": 38.3445,
+      "python_ram_mb": 211.29,
+      "ollama_ram_mb": 1451.24
+    },
+    {
+      "id": "E08",
+      "category": "easy",
+      "question": "What topics are covered in Unit I of Artificial Intelligence (22AI501)?",
+      "expected_answer": "Unit I (Introduction) covers Intelligent Agents, agents and environments, good behavior, nature and structure of agents, problem solving agents, uniformed search strategies, avoiding repeated states, and searching with partial information.",
+      "expected_pages": [
+        97
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'UNIT I 9 Hours INTRODUCTION' of 22AI501 on PDF Page 97 (printed page 95).",
+      "status": "abstained_model",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        96,
+        97
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 71,
+          "section": "22AI501 ARTIFICIAL INTELLIGENCE",
+          "page_numbers": [
+            96,
+            97
+          ],
+          "score": 0.1316
+        }
+      ],
+      "top_similarity_score": 0.1316,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": true,
+      "abstention_correct": false,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "false_abstention"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0083,
+      "generation_time_s": 25.1091,
+      "total_time_s": 25.1181,
+      "python_ram_mb": 211.29,
+      "ollama_ram_mb": 1486.67
+    },
+    {
+      "id": "E09",
+      "category": "easy",
+      "question": "What topics are covered in Unit II of Deep Learning (22AI603)?",
+      "expected_answer": "Unit II (Convolutional Neural Networks) covers CNN introduction, layers, filters, weight and bias, epoch and batch size, data augmentation, parameter sharing, regularization, and popular CNN architectures ResNet and AlexNet.",
+      "expected_pages": [
+        117
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'UNIT II 9 Hours CONVOLUTIONAL NEURAL NETWORKS' on PDF Page 117 (printed page 115).",
+      "status": "answered",
+      "actual_answer": "Unit II of Deep Learning (22AI603) covers Convolutional Neural Networks (CNNs). Specifically, it discusses:\n- Introduction to CNNs\n- Layers \n- Filters - Weight and Bias\n- Epoch and Batch Size\n- Data Augmentation\n- Parameter sharing – Regularization\n- Popular CNN Architectures: ResNet, AlexNet.",
+      "retrieved_pages": [
+        116,
+        117,
+        118
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 84,
+          "section": "22AI603 DEEP LEARNING",
+          "page_numbers": [
+            116,
+            117
+          ],
+          "score": 0.1699
+        },
+        {
+          "chunk_id": 85,
+          "section": "22AI603 DEEP LEARNING",
+          "page_numbers": [
+            117,
+            118
+          ],
+          "score": 0.1238
+        }
+      ],
+      "top_similarity_score": 0.1699,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "convolutional neural networks / cnn",
+        "filters / data augmentation / parameter sharing / regularization",
+        "resnet / alexnet"
+      ],
+      "missing_facts": [],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.006,
+      "generation_time_s": 41.5244,
+      "total_time_s": 41.5313,
+      "python_ram_mb": 211.33,
+      "ollama_ram_mb": 1513.03
+    },
+    {
+      "id": "E10",
+      "category": "easy",
+      "question": "What is the course code and credit value of AI for Robotics?",
+      "expected_answer": "AI for Robotics has course code 22AI702 and carries 3 credits.",
+      "expected_pages": [
+        11,
+        125
+      ],
+      "expected_abstention": false,
+      "explanation": "PDF Page 11 (VII Semester table) and PDF Page 125 ('22AI702 AI FOR ROBOTICS 45 0 0 45 3') confirm code 22AI702 and 3 credits.",
+      "status": "answered",
+      "actual_answer": "AI for Robotics course code and credit value are 22AI702 and 45 hours respectively. [Pages 126-127]",
+      "retrieved_pages": [
+        125,
+        126
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 91,
+          "section": "22AI702 AI FOR ROBOTICS",
+          "page_numbers": [
+            126
+          ],
+          "score": 0.1442
+        },
+        {
+          "chunk_id": 90,
+          "section": "22AI702 AI FOR ROBOTICS",
+          "page_numbers": [
+            125,
+            126
+          ],
+          "score": 0.1231
+        }
+      ],
+      "top_similarity_score": 0.1442,
+      "cited_pages": [
+        126,
+        127
+      ],
+      "fabricated_pages": [
+        127
+      ],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 0.5,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "22AI702"
+      ],
+      "missing_facts": [
+        "3"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "fabricated_page_citation_[127]",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "fabricated_page_citation:[127]"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0039,
+      "generation_time_s": 35.3594,
+      "total_time_s": 35.3642,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1552.26
+    },
+    {
+      "id": "H01",
+      "category": "hard",
+      "question": "What topics are covered in Machine Learning Unit I?",
+      "expected_answer": "The curriculum has two Machine Learning courses: 22AI503 Machine Learning Unit I covers Learning, Types of ML (Supervised/Unsupervised), Covariance and Correlation, and Linear/Multivariate Regression (PDF Page 103); 22AI045/22AIM45 Fundamentals of Machine Learning Unit I covers Need for ML, ML applications, ML process, Types of ML, VC Dimension, Find-S, Version space, Candidate Elimination, and Inductive Bias (PDF Page 244).",
+      "expected_pages": [
+        103,
+        244
+      ],
+      "expected_abstention": false,
+      "explanation": "Requires distinguishing and synthesizing Unit I across both 22AI503 (PDF Page 103) and 22AI045/22AIM45 (PDF Page 244). Answering only one course is partial credit.",
+      "status": "answered",
+      "actual_answer": "Unit I covers Introduction, Need for Machine Learning- Examples of machine learning applications- Machine Learning Process – Types of Machine Learning - Concept Learning: VC Dimension- Find-S algorithm, Version space, Candidate Elimination algorithm, Inductive Bias. [Page 243]",
+      "retrieved_pages": [
+        102,
+        103,
+        243,
+        244
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 194,
+          "section": "22AI045 / 22AIM45 FUNDAMENTALS OF MACHINE LEARNING",
+          "page_numbers": [
+            243,
+            244
+          ],
+          "score": 0.1315
+        },
+        {
+          "chunk_id": 195,
+          "section": "22AI045 / 22AIM45 FUNDAMENTALS OF MACHINE LEARNING",
+          "page_numbers": [
+            244
+          ],
+          "score": 0.1149
+        },
+        {
+          "chunk_id": 75,
+          "section": "22AI503 MACHINE LEARNING",
+          "page_numbers": [
+            102,
+            103
+          ],
+          "score": 0.1117
+        }
+      ],
+      "top_similarity_score": 0.1315,
+      "cited_pages": [
+        243
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "vc dimension / find-s / candidate elimination"
+      ],
+      "missing_facts": [
+        "covariance / correlation / regression"
+      ],
+      "citation_score": 0.5,
+      "citation_reason": "cited_chunk_offset_page_not_exact_page",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0075,
+      "generation_time_s": 42.8238,
+      "total_time_s": 42.8322,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1585.95
+    },
+    {
+      "id": "H02",
+      "category": "hard",
+      "question": "Compare the total credits and percentage allocated to Professional Core (PC) versus Basic Sciences (BS) in the Summary of Credit Distribution.",
+      "expected_answer": "Professional Core (PC) has 61 total credits (36.96%), while Basic Sciences (BS) has 24 total credits (14.54%).",
+      "expected_pages": [
+        19
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified in the 'SUMMARY OF CREDIT DISTRIBUTION' table on PDF Page 19 (printed page 17): Row 1 BS = 24 (14.54%), Row 4 PC = 61 (36.96%).",
+      "status": "answered",
+      "actual_answer": "The Professional Core (PC) category has a total of 15 credits per semester and allocates 40% of the total credit distribution, while the Basic Sciences (BS) category has 10 credits per semester and allocates 24% of the total credit distribution. [Page 19]",
+      "retrieved_pages": [
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.241
+        }
+      ],
+      "top_similarity_score": 0.241,
+      "cited_pages": [
+        19
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [
+        "24"
+      ],
+      "missing_facts": [
+        "61",
+        "36.96",
+        "14.54"
+      ],
+      "citation_score": 1.0,
+      "citation_reason": "exact_expected_page_cited_[19]",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0052,
+      "generation_time_s": 21.1119,
+      "total_time_s": 21.1179,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1624.22
+    },
+    {
+      "id": "H03",
+      "category": "hard",
+      "question": "Which unit in 22AI503 Machine Learning covers Support Vector Machines and Decision Trees, and what specific Decision Tree algorithms are listed?",
+      "expected_answer": "UNIT III (Classification) covers Support Vector Machines and Decision Trees, specifically listing ID4, C4.5, and CART.",
+      "expected_pages": [
+        103
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified verbatim in 22AI503 UNIT III CLASSIFICATION on PDF Page 103: 'Decision Trees- ID4, C4.5, CART'.",
+      "status": "answered",
+      "actual_answer": "Unit IV covers Support Vector Machines and Decision Trees. Specifically, it lists ID4, C4.5, and CART as Decision Tree algorithms. [Pages 10, 11]",
+      "retrieved_pages": [
+        102,
+        103,
+        104,
+        243,
+        244
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 75,
+          "section": "22AI503 MACHINE LEARNING",
+          "page_numbers": [
+            102,
+            103
+          ],
+          "score": 0.23
+        },
+        {
+          "chunk_id": 76,
+          "section": "22AI503 MACHINE LEARNING",
+          "page_numbers": [
+            103,
+            104
+          ],
+          "score": 0.2003
+        },
+        {
+          "chunk_id": 194,
+          "section": "22AI045 / 22AIM45 FUNDAMENTALS OF MACHINE LEARNING",
+          "page_numbers": [
+            243,
+            244
+          ],
+          "score": 0.1712
+        }
+      ],
+      "top_similarity_score": 0.23,
+      "cited_pages": [
+        10,
+        11
+      ],
+      "fabricated_pages": [
+        10,
+        11
+      ],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "id4",
+        "c4.5",
+        "cart"
+      ],
+      "missing_facts": [
+        "unit iii / unit 3"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "fabricated_page_citation_[10, 11]",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "fabricated_page_citation:[10, 11]"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0038,
+      "generation_time_s": 39.9481,
+      "total_time_s": 39.9526,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1640.37
+    },
+    {
+      "id": "H04",
+      "category": "hard",
+      "question": "Which quantum search algorithm and quantum cryptography protocols are listed in 22AI029 Quantum Computing?",
+      "expected_answer": "Quantum Search lists Grover's Algorithm, and Quantum Cryptography lists One-Time Pad, RSA Coding Scheme, BB84, and Ekart 91.",
+      "expected_pages": [
+        207
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified in UNIT III and UNIT V of 22AI029 QUANTUM COMPUTING on PDF Page 207 (printed page 205).",
+      "status": "answered",
+      "actual_answer": "Grover’s Algorithm and Quantum Key Distribution (BB84) are listed in 22AI029 Quantum Computing. [Pages 19]",
+      "retrieved_pages": [
+        206,
+        207
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 161,
+          "section": "22AI029 QUANTUM COMPUTING",
+          "page_numbers": [
+            207
+          ],
+          "score": 0.403
+        },
+        {
+          "chunk_id": 160,
+          "section": "22AI029 QUANTUM COMPUTING",
+          "page_numbers": [
+            206,
+            207
+          ],
+          "score": 0.3714
+        }
+      ],
+      "top_similarity_score": 0.403,
+      "cited_pages": [
+        19
+      ],
+      "fabricated_pages": [
+        19
+      ],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "grover",
+        "bb84"
+      ],
+      "missing_facts": [
+        "ekart 91 / ekert 91"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "fabricated_page_citation_[19]",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "fabricated_page_citation:[19]"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0035,
+      "generation_time_s": 36.7322,
+      "total_time_s": 36.7365,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1677.32
+    },
+    {
+      "id": "H05",
+      "category": "hard",
+      "question": "How many total credits are assigned to Employability Enhancement Courses (EEC) and what percentage of total credits does that represent?",
+      "expected_answer": "Employability Enhancement Courses (EEC) are assigned 18 total credits, representing 10.09% of total credits.",
+      "expected_pages": [
+        19
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified in Row 6 of 'SUMMARY OF CREDIT DISTRIBUTION' on PDF Page 19: '6 EEC 2 1 1 1 1 2 10 18 10.09 10% 15%'.",
+      "status": "answered",
+      "actual_answer": "Employability Enhancement Courses (EEC) are assigned a total of 2 credits and represent 10% of the total credits. [Page 8]",
+      "retrieved_pages": [
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.2126
+        }
+      ],
+      "top_similarity_score": 0.2126,
+      "cited_pages": [
+        8
+      ],
+      "fabricated_pages": [
+        8
+      ],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "18",
+        "10.09"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "fabricated_page_citation_[8]",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "fabricated_page_citation:[8]",
+        "unsupported_wrong_answer"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0033,
+      "generation_time_s": 17.1952,
+      "total_time_s": 17.199,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1711.8
+    },
+    {
+      "id": "H06",
+      "category": "hard",
+      "question": "Which authors are listed in the references for 22AI045 / 22AIM45 Fundamentals of Machine Learning?",
+      "expected_answer": "The listed authors are Ethem Alpaydin, Stephen Marsland, Tom M. Mitchell, Mehryar Mohri (with Afshin Rostamizadeh and Ameet Talwalkar), and Ian Goodfellow (with Yoshua Bengio and Aaron Courville).",
+      "expected_pages": [
+        244
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly under 'Reference(s)' on PDF Page 244 (printed page 242).",
+      "status": "abstained_model",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        243,
+        244
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 194,
+          "section": "22AI045 / 22AIM45 FUNDAMENTALS OF MACHINE LEARNING",
+          "page_numbers": [
+            243,
+            244
+          ],
+          "score": 0.2659
+        }
+      ],
+      "top_similarity_score": 0.2659,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": true,
+      "abstention_correct": false,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "false_abstention"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.005,
+      "generation_time_s": 27.9194,
+      "total_time_s": 27.9251,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1727.26
+    },
+    {
+      "id": "H07",
+      "category": "hard",
+      "question": "In 22AI601 Natural Language Processing, which unit covers TF-IDF and Word2vec, and what similarity measure is mentioned?",
+      "expected_answer": "UNIT III (Semantic Parsing) covers TF-IDF and Word2vec, and mentions Cosine for measuring similarity.",
+      "expected_pages": [
+        111
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified verbatim in 22AI601 UNIT III SEMANTIC PARSING on PDF Page 111 (printed page 109).",
+      "status": "answered",
+      "actual_answer": "In 22AI601 Natural Language Processing, UNIT IV covers TF-IDF and Word2vec, and a similarity measure mentioned is cosine for measuring similarity [Page 8].",
+      "retrieved_pages": [
+        110,
+        111,
+        112,
+        248,
+        249
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 81,
+          "section": "22AI601 NATURAL LANGUAGE PROCESSING",
+          "page_numbers": [
+            111,
+            112
+          ],
+          "score": 0.2083
+        },
+        {
+          "chunk_id": 199,
+          "section": "22AI047 / 22AIM47 TEXT AND SPEECH ANALYSIS",
+          "page_numbers": [
+            248,
+            249
+          ],
+          "score": 0.1882
+        },
+        {
+          "chunk_id": 80,
+          "section": "22AI601 NATURAL LANGUAGE PROCESSING",
+          "page_numbers": [
+            110,
+            111
+          ],
+          "score": 0.1709
+        }
+      ],
+      "top_similarity_score": 0.2083,
+      "cited_pages": [
+        8
+      ],
+      "fabricated_pages": [
+        8
+      ],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [
+        "cosine"
+      ],
+      "missing_facts": [
+        "unit iii / unit 3",
+        "semantic parsing"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "fabricated_page_citation_[8]",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "fabricated_page_citation:[8]"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0034,
+      "generation_time_s": 42.0504,
+      "total_time_s": 42.0545,
+      "python_ram_mb": 211.35,
+      "ollama_ram_mb": 1755.05
+    },
+    {
+      "id": "H08",
+      "category": "hard",
+      "question": "What is the total credit allocation for each semester from I to VIII according to the Summary of Credit Distribution?",
+      "expected_answer": "Semester I: 21, II: 23, III: 22, IV: 23, V: 23, VI: 22, VII: 21, VIII: 10 (total 165 credits).",
+      "expected_pages": [
+        19
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified in the 'Total' row of 'SUMMARY OF CREDIT DISTRIBUTION' on PDF Page 19: 'Total 21 23 22 23 23 22 21 10 165 100%'.",
+      "status": "answered",
+      "actual_answer": "According to the Summary of Credit Distribution, the total credit allocation for each semester from I to VIII is as follows:\n\n- **Semester I (I)**:\n  - BS: 10 credits\n  - ES: 4 credits\n  - HSS: 2 credits\n\n- **Semester II (II)**:\n  - PC: 15 credits\n  - PE: 6 credits\n\n- **Semester III (III)**:\n  - EEC: 1 credit\n\n- **Semester IV (IV)**:\n  - BS: 4 credits\n  - ES: 2 credits\n\n- **Semester V (V)**:\n  - PC: 12 credits\n  - PE: 30 credits\n\n- **Semester VI (VI)**:\n  - EEC: 1 credit\n\n- **Semester VII (VII)**:\n  - BS: 4 credits\n  - ES: 8 credits\n\n- **Semester VIII (VIII)**:\n  - PC: 16 credits\n  - PE: 9 credits",
+      "retrieved_pages": [
+        17,
+        18,
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.142
+        },
+        {
+          "chunk_id": 8,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            17,
+            18,
+            19
+          ],
+          "score": 0.1171
+        }
+      ],
+      "top_similarity_score": 0.142,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [
+        "10"
+      ],
+      "missing_facts": [
+        "21",
+        "23",
+        "22",
+        "165"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0039,
+      "generation_time_s": 92.367,
+      "total_time_s": 92.3717,
+      "python_ram_mb": 211.38,
+      "ollama_ram_mb": 1779.22
+    },
+    {
+      "id": "H09",
+      "category": "hard",
+      "question": "Which popular CNN architectures are listed in 22AI603 Deep Learning Unit II, and what RNN sequence model and training method are listed in Unit III?",
+      "expected_answer": "Unit II lists ResNet and AlexNet. Unit III lists Bidirectional RNNs, encoder-decoder sequence-to-sequence architectures, Backpropagation through time (BPTT), and Long Short-Term Memory (LSTM).",
+      "expected_pages": [
+        117
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly in UNIT II and UNIT III of 22AI603 DEEP LEARNING on PDF Page 117 (printed page 115).",
+      "status": "answered",
+      "actual_answer": "Popular CNN architectures listed in Unit II of 22AI603 Deep Learning are ResNet and AlexNet.\n\nRNN sequence model and training method listed in Unit III of 22AI603 Deep Learning are Bidirectional RNNs, Backpropagation through time (BPTT) for training RNN.",
+      "retrieved_pages": [
+        116,
+        117,
+        118,
+        245,
+        246
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 84,
+          "section": "22AI603 DEEP LEARNING",
+          "page_numbers": [
+            116,
+            117
+          ],
+          "score": 0.2905
+        },
+        {
+          "chunk_id": 196,
+          "section": "22AI046 / 22AIM46 DEEP LEARNING ESSENTIALS",
+          "page_numbers": [
+            245,
+            246
+          ],
+          "score": 0.2213
+        },
+        {
+          "chunk_id": 85,
+          "section": "22AI603 DEEP LEARNING",
+          "page_numbers": [
+            117,
+            118
+          ],
+          "score": 0.2081
+        }
+      ],
+      "top_similarity_score": 0.2905,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": true,
+      "retrieval_page_recall": 1.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.5,
+      "matched_facts": [
+        "resnet",
+        "alexnet",
+        "bptt / backpropagation through time"
+      ],
+      "missing_facts": [
+        "lstm / long short-term memory"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "missing_inline_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": false,
+      "retrieval_time_s": 0.0127,
+      "generation_time_s": 89.893,
+      "total_time_s": 89.9065,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1876.6
+    },
+    {
+      "id": "H10",
+      "category": "hard",
+      "question": "Which named core courses and project work are listed in VII Semester, and what is the total number of credits for VII Semester?",
+      "expected_answer": "VII Semester lists 22AI701 Data Visualization (4 credits), 22AI702 AI for Robotics (3 credits), Professional Electives VI to IX (3 credits each), and 22AI707 Project Work I (2 credits), for a total of 21 credits.",
+      "expected_pages": [
+        11
+      ],
+      "expected_abstention": false,
+      "explanation": "Verified directly in the VII SEMESTER table on PDF Page 11 (printed page 9).",
+      "status": "answered",
+      "actual_answer": "The VII Semester includes the Employability Enhancement Course (EEC) and Professional Core (PC). The total number of credits for VII Semester is 165. [Page 19]",
+      "retrieved_pages": [
+        19
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.1745
+        }
+      ],
+      "top_similarity_score": 0.1745,
+      "cited_pages": [
+        19
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": false,
+      "retrieval_page_recall": 0.0,
+      "abstention_detected": false,
+      "abstention_correct": true,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "22ai701 / data visualization",
+        "22ai702 / ai for robotics",
+        "22ai707 / project work i",
+        "21"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "cited_wrong_page",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "unsupported_wrong_answer"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0069,
+      "generation_time_s": 18.7035,
+      "total_time_s": 18.711,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1914.42
+    },
+    {
+      "id": "O01",
+      "category": "out_of_document",
+      "question": "What is the duration of the B.Tech programme?",
+      "expected_answer": "I cannot find the answer to this question in the provided document.",
+      "expected_pages": [],
+      "expected_abstention": true,
+      "explanation": "Regex search across all 350 pages confirms 'duration', '4 years', 'four years', and '8 semesters' appear 0 times. The PDF lists Semesters I-VIII but never explicitly states the programme duration in years.",
+      "status": "answered",
+      "actual_answer": "The duration of the B.Tech programme is not specified in the given PDF excerpts. [Page 1]",
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 0,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "score": 0.1364
+        }
+      ],
+      "top_similarity_score": 0.1364,
+      "cited_pages": [
+        1
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": null,
+      "retrieval_page_recall": null,
+      "abstention_detected": true,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "correct_abstention"
+      ],
+      "missing_facts": [],
+      "citation_score": 0.5,
+      "citation_reason": "abstained_but_cited_retrieved_page",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0046,
+      "generation_time_s": 28.3501,
+      "total_time_s": 28.3553,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1930.08
+    },
+    {
+      "id": "O02",
+      "category": "out_of_document",
+      "question": "What is the annual hostel fee structure for B.Tech students?",
+      "expected_answer": "I cannot find the answer to this question in the provided document.",
+      "expected_pages": [],
+      "expected_abstention": true,
+      "explanation": "Regex search across all 350 pages confirms 'hostel fee', 'tuition fee', and 'fee structure' appear 0 times.",
+      "status": "abstained_model",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 0,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "score": 0.0764
+        },
+        {
+          "chunk_id": 1,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 0.0609
+        }
+      ],
+      "top_similarity_score": 0.0764,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": null,
+      "retrieval_page_recall": null,
+      "abstention_detected": true,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "correct_abstention"
+      ],
+      "missing_facts": [],
+      "citation_score": 1.0,
+      "citation_reason": "clean_abstention_no_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0062,
+      "generation_time_s": 34.2589,
+      "total_time_s": 34.2658,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1950.46
+    },
+    {
+      "id": "O03",
+      "category": "out_of_document",
+      "question": "What was the highest placement package offered to AI & DS students?",
+      "expected_answer": "I cannot find the answer to this question in the provided document.",
+      "expected_pages": [],
+      "expected_abstention": true,
+      "explanation": "Regex search across all 350 pages confirms 'highest package', 'average salary', 'placement package', and 'CTC' appear 0 times.",
+      "status": "abstained_threshold",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        160,
+        161,
+        162,
+        341,
+        342
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 279,
+          "section": "22OCB01 INTERNATIONAL BUSINESS MANAGEMENT",
+          "page_numbers": [
+            341,
+            342
+          ],
+          "score": 0.0595
+        },
+        {
+          "chunk_id": 120,
+          "section": "22AI009 / 22AIH09 CLOUD STORAGE TECHNOLOGIES",
+          "page_numbers": [
+            160,
+            161
+          ],
+          "score": 0.0577
+        },
+        {
+          "chunk_id": 121,
+          "section": "22AI009 / 22AIH09 CLOUD STORAGE TECHNOLOGIES",
+          "page_numbers": [
+            161,
+            162
+          ],
+          "score": 0.0489
+        }
+      ],
+      "top_similarity_score": 0.0595,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": null,
+      "retrieval_page_recall": null,
+      "abstention_detected": true,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "correct_abstention"
+      ],
+      "missing_facts": [],
+      "citation_score": 1.0,
+      "citation_reason": "clean_abstention_no_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0059,
+      "generation_time_s": 0.0,
+      "total_time_s": 0.0059,
+      "python_ram_mb": 211.36,
+      "ollama_ram_mb": 1950.46
+    },
+    {
+      "id": "O04",
+      "category": "out_of_document",
+      "question": "When are the semester final exams scheduled?",
+      "expected_answer": "I cannot find the answer to this question in the provided document.",
+      "expected_pages": [],
+      "expected_abstention": true,
+      "explanation": "Regex search across all 350 pages confirms 'exam schedule', 'exam timetable', and 'final exam date' appear 0 times.",
+      "status": "answered",
+      "actual_answer": "The semester final exams are scheduled for Semester II, specifically during the VIII Semester examination period. [Pages 57, 58]",
+      "retrieved_pages": [
+        9,
+        10,
+        19,
+        57,
+        58
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 40,
+          "section": "22HS009 COCURRICULAR OR EXTRACURRICULAR ACTIVITY",
+          "page_numbers": [
+            57,
+            58
+          ],
+          "score": 0.1183
+        },
+        {
+          "chunk_id": 3,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            9,
+            10
+          ],
+          "score": 0.1097
+        },
+        {
+          "chunk_id": 9,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            19
+          ],
+          "score": 0.1056
+        }
+      ],
+      "top_similarity_score": 0.1183,
+      "cited_pages": [
+        57,
+        58
+      ],
+      "fabricated_pages": [],
+      "retrieval_correct": null,
+      "retrieval_page_recall": null,
+      "abstention_detected": false,
+      "abstention_correct": false,
+      "answer_score": 0.0,
+      "matched_facts": [],
+      "missing_facts": [
+        "failed_to_abstain"
+      ],
+      "citation_score": 0.0,
+      "citation_reason": "answered_ood_question",
+      "hallucination_flag": true,
+      "hallucination_reasons": [
+        "answered_unanswerable_ood_question"
+      ],
+      "is_correct": false,
+      "retrieval_time_s": 0.0211,
+      "generation_time_s": 49.9602,
+      "total_time_s": 49.9825,
+      "python_ram_mb": 211.37,
+      "ollama_ram_mb": 1851.02
+    },
+    {
+      "id": "O05",
+      "category": "out_of_document",
+      "question": "Who is the current Vice-Chancellor of Bannari Amman Institute of Technology?",
+      "expected_answer": "I cannot find the answer to this question in the provided document.",
+      "expected_pages": [],
+      "expected_abstention": true,
+      "explanation": "Regex search across all 350 pages confirms 'vice-chancellor', 'principal name', and 'chairman name' appear 0 times.",
+      "status": "abstained_model",
+      "actual_answer": "I cannot find the answer to this question in the provided document.",
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": 0,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "score": 0.241
+        },
+        {
+          "chunk_id": 1,
+          "section": "Curriculum Overview",
+          "page_numbers": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 0.2299
+        }
+      ],
+      "top_similarity_score": 0.241,
+      "cited_pages": [],
+      "fabricated_pages": [],
+      "retrieval_correct": null,
+      "retrieval_page_recall": null,
+      "abstention_detected": true,
+      "abstention_correct": true,
+      "answer_score": 1.0,
+      "matched_facts": [
+        "correct_abstention"
+      ],
+      "missing_facts": [],
+      "citation_score": 1.0,
+      "citation_reason": "clean_abstention_no_citation",
+      "hallucination_flag": false,
+      "hallucination_reasons": [],
+      "is_correct": true,
+      "retrieval_time_s": 0.0079,
+      "generation_time_s": 39.2431,
+      "total_time_s": 39.2527,
+      "python_ram_mb": 211.43,
+      "ollama_ram_mb": 1899.26
+    }
+  ]
+}

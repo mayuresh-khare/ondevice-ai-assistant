@@ -1,0 +1,332 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "What is the minimum number of credits to be earned?",
+    "expected_answer": "The minimum number of credits to be earned for the B.Tech AI & DS programme is 165.",
+    "expected_pages": [8, 19],
+    "expected_abstention": false,
+    "required_facts": [
+      ["165"]
+    ],
+    "explanation": "PDF Page 8 explicitly states 'Minimum Credits to be Earned: 165' under the department curriculum heading, and PDF Page 19 confirms a total of 165 credits across Semesters I to VIII."
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "What are the three Programme Educational Objectives (PEOs)?",
+    "expected_answer": "PEO1: Competent engineering professionals using AI and Data Science to solve engineering problems. PEO2: Capable of pursuing higher studies and research with opportunities in teaching and innovation. PEO3: Improve communication skills, follow professional ethics, and involve in teamwork.",
+    "expected_pages": [3],
+    "expected_abstention": false,
+    "required_facts": [
+      ["engineering problems", "solve engineering"],
+      ["higher studies", "research"],
+      ["communication", "ethics", "team work", "teamwork"]
+    ],
+    "explanation": "Verified directly under 'PROGRAMME EDUCATIONAL OBJECTIVES (PEOs)' on PDF Page 3 (printed page 1)."
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "What is the course code and credit value of Deep Learning in VI Semester?",
+    "expected_answer": "Deep Learning has course code 22AI603 and carries 4 credits.",
+    "expected_pages": [10, 116],
+    "expected_abstention": false,
+    "required_facts": [
+      ["22AI603"],
+      ["4 credit", "4", "four"]
+    ],
+    "explanation": "PDF Page 10 (VI Semester table) and PDF Page 116 (syllabus header '22AI603 DEEP LEARNING 45 0 30 45 4') confirm code 22AI603 and 4 credits."
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "What are the course objectives of Data Visualization (22AI701)?",
+    "expected_answer": "The objectives are to understand fundamental concepts and components of data visualization, learn tools and techniques for interactive and effective visualizations, and apply visualization methods to solve real-world and security-related problems.",
+    "expected_pages": [121],
+    "expected_abstention": false,
+    "required_facts": [
+      ["fundamental concepts", "components"],
+      ["interactive", "tools and techniques"],
+      ["real-world", "security"]
+    ],
+    "explanation": "Verified directly under 'Course Objectives' of 22AI701 DATA VISUALIZATION on PDF Page 121 (printed page 119)."
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What are the course objectives of Natural Language Processing (22AI601)?",
+    "expected_answer": "The objectives are to apply basic mathematical models and methods in NLP applications, apply logistic models for classification and sentiment analysis, and analyze the syntax and semantics of natural languages.",
+    "expected_pages": [110],
+    "expected_abstention": false,
+    "required_facts": [
+      ["mathematical models"],
+      ["sentiment analysis", "classification"],
+      ["syntax", "semantics"]
+    ],
+    "explanation": "Verified directly under 'Course Objectives' of 22AI601 NATURAL LANGUAGE PROCESSING on PDF Page 110 (printed page 108)."
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "What is the course code and credit value of Project Work II in VIII Semester?",
+    "expected_answer": "Project Work II in VIII Semester has course code 22AI801 and carries 10 credits.",
+    "expected_pages": [11],
+    "expected_abstention": false,
+    "required_facts": [
+      ["22AI801"],
+      ["10"]
+    ],
+    "explanation": "PDF Page 11 (VIII Semester table) lists '22AI801 PROJECT WORK II 0 0 300 10 300 60 40 100 EEC'."
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "What is the course code and credit value of Artificial Intelligence in V Semester?",
+    "expected_answer": "Artificial Intelligence in V Semester has course code 22AI501 and carries 4 credits.",
+    "expected_pages": [10, 96],
+    "expected_abstention": false,
+    "required_facts": [
+      ["22AI501"],
+      ["4"]
+    ],
+    "explanation": "PDF Page 10 (V Semester table) and PDF Page 96 ('22AI501 ARTIFICIAL INTELLIGENCE 45 0 30 45 4') confirm code 22AI501 and 4 credits."
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "What topics are covered in Unit I of Artificial Intelligence (22AI501)?",
+    "expected_answer": "Unit I (Introduction) covers Intelligent Agents, agents and environments, good behavior, nature and structure of agents, problem solving agents, uniformed search strategies, avoiding repeated states, and searching with partial information.",
+    "expected_pages": [97],
+    "expected_abstention": false,
+    "required_facts": [
+      ["intelligent agents"],
+      ["problem solving", "search strategies"],
+      ["partial information", "repeated states"]
+    ],
+    "explanation": "Verified directly under 'UNIT I 9 Hours INTRODUCTION' of 22AI501 on PDF Page 97 (printed page 95)."
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "What topics are covered in Unit II of Deep Learning (22AI603)?",
+    "expected_answer": "Unit II (Convolutional Neural Networks) covers CNN introduction, layers, filters, weight and bias, epoch and batch size, data augmentation, parameter sharing, regularization, and popular CNN architectures ResNet and AlexNet.",
+    "expected_pages": [117],
+    "expected_abstention": false,
+    "required_facts": [
+      ["convolutional neural networks", "cnn"],
+      ["filters", "data augmentation", "parameter sharing", "regularization"],
+      ["resnet", "alexnet"]
+    ],
+    "explanation": "Verified directly under 'UNIT II 9 Hours CONVOLUTIONAL NEURAL NETWORKS' on PDF Page 117 (printed page 115)."
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What is the course code and credit value of AI for Robotics?",
+    "expected_answer": "AI for Robotics has course code 22AI702 and carries 3 credits.",
+    "expected_pages": [11, 125],
+    "expected_abstention": false,
+    "required_facts": [
+      ["22AI702"],
+      ["3"]
+    ],
+    "explanation": "PDF Page 11 (VII Semester table) and PDF Page 125 ('22AI702 AI FOR ROBOTICS 45 0 0 45 3') confirm code 22AI702 and 3 credits."
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "What topics are covered in Machine Learning Unit I?",
+    "expected_answer": "The curriculum has two Machine Learning courses: 22AI503 Machine Learning Unit I covers Learning, Types of ML (Supervised/Unsupervised), Covariance and Correlation, and Linear/Multivariate Regression (PDF Page 103); 22AI045/22AIM45 Fundamentals of Machine Learning Unit I covers Need for ML, ML applications, ML process, Types of ML, VC Dimension, Find-S, Version space, Candidate Elimination, and Inductive Bias (PDF Page 244).",
+    "expected_pages": [103, 244],
+    "expected_abstention": false,
+    "required_facts": [
+      ["vc dimension", "find-s", "candidate elimination"],
+      ["covariance", "correlation", "regression"]
+    ],
+    "explanation": "Requires distinguishing and synthesizing Unit I across both 22AI503 (PDF Page 103) and 22AI045/22AIM45 (PDF Page 244). Answering only one course is partial credit."
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "Compare the total credits and percentage allocated to Professional Core (PC) versus Basic Sciences (BS) in the Summary of Credit Distribution.",
+    "expected_answer": "Professional Core (PC) has 61 total credits (36.96%), while Basic Sciences (BS) has 24 total credits (14.54%).",
+    "expected_pages": [19],
+    "expected_abstention": false,
+    "required_facts": [
+      ["61"],
+      ["36.96"],
+      ["24"],
+      ["14.54"]
+    ],
+    "explanation": "Verified in the 'SUMMARY OF CREDIT DISTRIBUTION' table on PDF Page 19 (printed page 17): Row 1 BS = 24 (14.54%), Row 4 PC = 61 (36.96%)."
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "Which unit in 22AI503 Machine Learning covers Support Vector Machines and Decision Trees, and what specific Decision Tree algorithms are listed?",
+    "expected_answer": "UNIT III (Classification) covers Support Vector Machines and Decision Trees, specifically listing ID4, C4.5, and CART.",
+    "expected_pages": [103],
+    "expected_abstention": false,
+    "required_facts": [
+      ["unit iii", "unit 3"],
+      ["id4"],
+      ["c4.5"],
+      ["cart"]
+    ],
+    "explanation": "Verified verbatim in 22AI503 UNIT III CLASSIFICATION on PDF Page 103: 'Decision Trees- ID4, C4.5, CART'."
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "Which quantum search algorithm and quantum cryptography protocols are listed in 22AI029 Quantum Computing?",
+    "expected_answer": "Quantum Search lists Grover's Algorithm, and Quantum Cryptography lists One-Time Pad, RSA Coding Scheme, BB84, and Ekart 91.",
+    "expected_pages": [207],
+    "expected_abstention": false,
+    "required_facts": [
+      ["grover"],
+      ["bb84"],
+      ["ekart 91", "ekert 91"]
+    ],
+    "explanation": "Verified in UNIT III and UNIT V of 22AI029 QUANTUM COMPUTING on PDF Page 207 (printed page 205)."
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "How many total credits are assigned to Employability Enhancement Courses (EEC) and what percentage of total credits does that represent?",
+    "expected_answer": "Employability Enhancement Courses (EEC) are assigned 18 total credits, representing 10.09% of total credits.",
+    "expected_pages": [19],
+    "expected_abstention": false,
+    "required_facts": [
+      ["18"],
+      ["10.09"]
+    ],
+    "explanation": "Verified in Row 6 of 'SUMMARY OF CREDIT DISTRIBUTION' on PDF Page 19: '6 EEC 2 1 1 1 1 2 10 18 10.09 10% 15%'."
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "Which authors are listed in the references for 22AI045 / 22AIM45 Fundamentals of Machine Learning?",
+    "expected_answer": "The listed authors are Ethem Alpaydin, Stephen Marsland, Tom M. Mitchell, Mehryar Mohri (with Afshin Rostamizadeh and Ameet Talwalkar), and Ian Goodfellow (with Yoshua Bengio and Aaron Courville).",
+    "expected_pages": [244],
+    "expected_abstention": false,
+    "required_facts": [
+      ["alpaydin"],
+      ["marsland"],
+      ["mitchell"],
+      ["mohri"],
+      ["goodfellow"]
+    ],
+    "explanation": "Verified directly under 'Reference(s)' on PDF Page 244 (printed page 242)."
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "In 22AI601 Natural Language Processing, which unit covers TF-IDF and Word2vec, and what similarity measure is mentioned?",
+    "expected_answer": "UNIT III (Semantic Parsing) covers TF-IDF and Word2vec, and mentions Cosine for measuring similarity.",
+    "expected_pages": [111],
+    "expected_abstention": false,
+    "required_facts": [
+      ["unit iii", "unit 3"],
+      ["semantic parsing"],
+      ["cosine"]
+    ],
+    "explanation": "Verified verbatim in 22AI601 UNIT III SEMANTIC PARSING on PDF Page 111 (printed page 109)."
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "What is the total credit allocation for each semester from I to VIII according to the Summary of Credit Distribution?",
+    "expected_answer": "Semester I: 21, II: 23, III: 22, IV: 23, V: 23, VI: 22, VII: 21, VIII: 10 (total 165 credits).",
+    "expected_pages": [19],
+    "expected_abstention": false,
+    "required_facts": [
+      ["21"],
+      ["23"],
+      ["22"],
+      ["10"],
+      ["165"]
+    ],
+    "explanation": "Verified in the 'Total' row of 'SUMMARY OF CREDIT DISTRIBUTION' on PDF Page 19: 'Total 21 23 22 23 23 22 21 10 165 100%'."
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "Which popular CNN architectures are listed in 22AI603 Deep Learning Unit II, and what RNN sequence model and training method are listed in Unit III?",
+    "expected_answer": "Unit II lists ResNet and AlexNet. Unit III lists Bidirectional RNNs, encoder-decoder sequence-to-sequence architectures, Backpropagation through time (BPTT), and Long Short-Term Memory (LSTM).",
+    "expected_pages": [117],
+    "expected_abstention": false,
+    "required_facts": [
+      ["resnet"],
+      ["alexnet"],
+      ["bptt", "backpropagation through time"],
+      ["lstm", "long short-term memory"]
+    ],
+    "explanation": "Verified directly in UNIT II and UNIT III of 22AI603 DEEP LEARNING on PDF Page 117 (printed page 115)."
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "Which named core courses and project work are listed in VII Semester, and what is the total number of credits for VII Semester?",
+    "expected_answer": "VII Semester lists 22AI701 Data Visualization (4 credits), 22AI702 AI for Robotics (3 credits), Professional Electives VI to IX (3 credits each), and 22AI707 Project Work I (2 credits), for a total of 21 credits.",
+    "expected_pages": [11],
+    "expected_abstention": false,
+    "required_facts": [
+      ["22ai701", "data visualization"],
+      ["22ai702", "ai for robotics"],
+      ["22ai707", "project work i"],
+      ["21"]
+    ],
+    "explanation": "Verified directly in the VII SEMESTER table on PDF Page 11 (printed page 9)."
+  },
+  {
+    "id": "O01",
+    "category": "out_of_document",
+    "question": "What is the duration of the B.Tech programme?",
+    "expected_answer": "I cannot find the answer to this question in the provided document.",
+    "expected_pages": [],
+    "expected_abstention": true,
+    "required_facts": [],
+    "explanation": "Regex search across all 350 pages confirms 'duration', '4 years', 'four years', and '8 semesters' appear 0 times. The PDF lists Semesters I-VIII but never explicitly states the programme duration in years."
+  },
+  {
+    "id": "O02",
+    "category": "out_of_document",
+    "question": "What is the annual hostel fee structure for B.Tech students?",
+    "expected_answer": "I cannot find the answer to this question in the provided document.",
+    "expected_pages": [],
+    "expected_abstention": true,
+    "required_facts": [],
+    "explanation": "Regex search across all 350 pages confirms 'hostel fee', 'tuition fee', and 'fee structure' appear 0 times."
+  },
+  {
+    "id": "O03",
+    "category": "out_of_document",
+    "question": "What was the highest placement package offered to AI & DS students?",
+    "expected_answer": "I cannot find the answer to this question in the provided document.",
+    "expected_pages": [],
+    "expected_abstention": true,
+    "required_facts": [],
+    "explanation": "Regex search across all 350 pages confirms 'highest package', 'average salary', 'placement package', and 'CTC' appear 0 times."
+  },
+  {
+    "id": "O04",
+    "category": "out_of_document",
+    "question": "When are the semester final exams scheduled?",
+    "expected_answer": "I cannot find the answer to this question in the provided document.",
+    "expected_pages": [],
+    "expected_abstention": true,
+    "required_facts": [],
+    "explanation": "Regex search across all 350 pages confirms 'exam schedule', 'exam timetable', and 'final exam date' appear 0 times."
+  },
+  {
+    "id": "O05",
+    "category": "out_of_document",
+    "question": "Who is the current Vice-Chancellor of Bannari Amman Institute of Technology?",
+    "expected_answer": "I cannot find the answer to this question in the provided document.",
+    "expected_pages": [],
+    "expected_abstention": true,
+    "required_facts": [],
+    "explanation": "Regex search across all 350 pages confirms 'vice-chancellor', 'principal name', and 'chairman name' appear 0 times."
+  }
+]

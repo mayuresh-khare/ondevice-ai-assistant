@@ -1,0 +1,53 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & local secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs, temporary files & crash dumps
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE / editor configuration
+.vscode/
+.idea/
+
+# Testing & type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Source PDF excluded unless redistribution permission is confirmed.
+# Users supply their own PDF locally and rebuild the index with ingest.py.
+data/curriculum.pdf
+data/*.pdf
+
+# Regenerable local TF-IDF index artifacts (rebuild with: python ingest.py --pdf data/curriculum.pdf)
+data/index/
+
+# Keep empty data directory tracked in Git
+!data/.gitkeep
+
+# IMPORTANT: Keep evaluation reports, university research deliverables, and submission notes tracked:
+#   !evaluation/
+#   !university_research/
+#   !submission/
+#   !screenshots/
